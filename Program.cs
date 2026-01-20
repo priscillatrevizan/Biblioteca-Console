@@ -108,24 +108,62 @@ Biblioteca biblioteca = new Biblioteca();
 biblioteca.CadastrarLivro(new Livro(1, "Dom Quixote"));
 biblioteca.CadastrarLivro(new Livro(2, "A Montanha Mágica"));
 biblioteca.CadastrarLivro(new Livro(3, "O Grande Gatsby"));
-biblioteca.CadastrarLivro(new Livro(4, "As Viagens de Gulliver")); 
+biblioteca.CadastrarLivro(new Livro(4, "As Viagens de Gulliver"));
 biblioteca.CadastrarLivro(new Livro(5, "Moby Dick"));
 
 // Loop principal do programa
 while (true)
 {
-    Console.WriteLine("\n=== Menu da Biblioteca ===");
-    Console.WriteLine("1. Listar Livros");
-    Console.Write("Escolha uma opção: ");
-    var opcao = Console.ReadLine();
+  Console.WriteLine("\n=== Menu da Biblioteca ===");
+  Console.WriteLine("1. Listar Livros");
+  Console.WriteLine("2. Emprestar Livro");
+  Console.Write("Escolha uma opção: ");
+  var opcao = Console.ReadLine();
+  switch (opcao)
+  {
+    case "1":
+      biblioteca.ListarLivros();
+      break;
+    case "2":
+      // Registrar locatário
+      Console.Write("Por favor Digite o nome de quem deseja emprestar o livro: ");
+      var locatario = Console.ReadLine() ?? string.Empty;
 
-    switch (opcao)
-    {
-        case "1":
-            biblioteca.ListarLivros();
-            break;
-        default:
-            Console.WriteLine("Opção inválida. Tente novamente.");
-            break;
-    }
+      Pessoa novoUser = new Pessoa(1, locatario);
+
+      biblioteca.CadastrarUsuario(novoUser);
+      Console.WriteLine($"Usuário: {locatario} cadastrado com sucesso!");
+
+      // Escolher livro para emprestar
+      Console.Write("Por favor, escolha o ID do livro que deseja emprestar: ");
+      biblioteca.ListarLivros();
+      if (!int.TryParse(Console.ReadLine(), out int idLivroEscolhido))
+      {
+        Console.WriteLine("ID inválido.");
+        break;
+      }
+
+      Livro? livroEscolhido = biblioteca.Livros.Find(item => item.ID == idLivroEscolhido);
+
+      if (livroEscolhido == null)
+      {
+        Console.WriteLine("Livro não encontrado.");
+        break;
+      }
+
+      if (biblioteca.EmprestarLivro(livroEscolhido, novoUser))
+      {
+        Console.WriteLine("\nEmpréstimo concluído! Veja o novo estoque:\n");
+        biblioteca.ListarLivros();
+      }
+      else
+      {
+        Console.WriteLine("Falha ao emprestar o livro.");
+      }
+
+      break;
+    default:
+      Console.WriteLine("Opção inválida.");
+      break;
+  }
 }

@@ -63,3 +63,21 @@ Projeto em Aula
 - Usar o método CadastrarLivro.
 
 ### 6º Passo - Crie a primeira opção do menu (listar todos os livros)
+
+### 7º Passo - Crie a segunda opção do menu (emprestar livro)
+
+#### Passo a passo do empréstimo:
+
+>> Por favor, registre o locatário.
+
+>> Digite o nome do locatário.
+
+>> CadastrarUsuario na biblioteca.
+
+>> Por favor, escolha o livro desejado.
+
+>> Listar todos os livros para o usuário escolher pelo ID.
+
+>> Pegar o livro escolhido pelo ID.
+
+>> EmprestarLivro(livroEscolhido, pessoaCadastrada).
