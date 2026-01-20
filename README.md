@@ -1,4 +1,4 @@
-Projeto em Aula
+## Projeto em Aula
 
 ### 1º Passo - Criar um projeto 
 #### Visual Studio Code
@@ -22,9 +22,9 @@ Projeto em Aula
 
 #### O que o bibliotecário pode fazer com o livro?
 
->> Construtor() 
->> Emprestar(string nomeLocatario) 
->> Devolver()
+>> `Construtor()` 
+>> `Emprestar(string nomeLocatario)` 
+>> `Devolver()`
 
 -----
 
@@ -36,9 +36,9 @@ Projeto em Aula
 
 #### O que a pessoa pode fazer com o livro?
 
->> Construtor() 
->> PegarEmprestado(Livro livro) 
->> Devolver(Livro livro)
+>> `Construtor()`
+>> `PegarEmprestado(Livro livro) `
+>> `Devolver(Livro livro)`
 
 -----
 
@@ -49,12 +49,12 @@ Projeto em Aula
 
 #### O que a biblioteca pode fazer com o livro?
 
->> Construtor() 
->> CadastrarLivro(Livro livro)  - Adicionar um livro na minha lista de livros
->> CadastrarUsuario(Pessoa pessoa) - Adicionar um usuário na minha lista de livros
->> ListarLivros() // percorrer os itens da lista e exibir o id, nome e status de cada livro
->> EmprestarLivro(Livro livro, pessoa pessoa) //mudar o status do livro para emprestado //adici onaro livro na lista do usuário > pessoa.PegarLivro(livro)
->> DevolverLivro)
+>> `Construtor()` 
+>> `CadastrarLivro(Livro livro)`  - Adicionar um livro na minha lista de livros
+>> `CadastrarUsuario(Pessoa pessoa)` - Adicionar um usuário na minha lista de livros
+>> `ListarLivros()` - percorrer os itens da lista e exibir o id, nome e status de cada livro
+>> `EmprestarLivro(Livro livro, pessoa pessoa)` - mudar o status do livro para emprestado //adici onaro livro na lista do usuário > pessoa.>> `PegarLivro(livro)`
+>> `DevolverLivro)`
 
 -----
 
@@ -68,19 +68,19 @@ Projeto em Aula
 
 #### Passo a passo do empréstimo:
 
->> Por favor, registre o locatário.
+>> `Por favor, registre o locatário.`
 
->> Digite o nome do locatário.
+>> `Digite o nome do locatário.`
 
->> CadastrarUsuario na biblioteca.
+>> `CadastrarUsuario na biblioteca.`
 
->> Por favor, escolha o livro desejado.
+>> `Por favor, escolha o livro desejado.`
 
->> Listar todos os livros para o usuário escolher pelo ID.
+>> `Listar todos os livros para o usuário escolher pelo ID.`
 
->> Pegar o livro escolhido pelo ID.
+>> `Pegar o livro escolhido pelo ID.`
 
->> EmprestarLivro(livroEscolhido, pessoaCadastrada).
+>> `EmprestarLivro(livroEscolhido, pessoaCadastrada).`
 
 
 ### 8º Passo - Crie a terceira opção do menu (sair)
