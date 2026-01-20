@@ -27,3 +27,17 @@ Projeto em Aula
 >> Devolver()
 
 -----
+
+### 3º Passo - Criar a Classe Pessoa
+
+- ID int 
+- Nome string 
+- Livros list
+
+#### O que a pessoa pode fazer com o livro?
+
+>> Construtor() 
+>> PegarEmprestado(Livro livro) 
+>> Devolver(Livro livro)
+
+-----
