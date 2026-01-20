@@ -81,3 +81,8 @@ Projeto em Aula
 >> Pegar o livro escolhido pelo ID.
 
 >> EmprestarLivro(livroEscolhido, pessoaCadastrada).
+
+
+### 8º Passo - Crie a terceira opção do menu (sair)
+
+### 9º Passo - Crie o repositório do github

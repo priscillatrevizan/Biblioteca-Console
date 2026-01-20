@@ -117,6 +117,7 @@ while (true)
   Console.WriteLine("\n=== Menu da Biblioteca ===");
   Console.WriteLine("1. Listar Livros");
   Console.WriteLine("2. Emprestar Livro");
+  Console.WriteLine("3. Sair");
   Console.Write("Escolha uma opção: ");
   var opcao = Console.ReadLine();
   switch (opcao)
@@ -165,5 +166,9 @@ while (true)
     default:
       Console.WriteLine("Opção inválida.");
       break;
+
+    case "3":
+      Console.WriteLine("Saindo do programa. Até mais!");
+      return;
   }
 }
