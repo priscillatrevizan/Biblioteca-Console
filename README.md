@@ -61,3 +61,5 @@ Projeto em Aula
 ###  5º Passo - Adicione livros na lista da biblioteca
 
 - Usar o método CadastrarLivro.
+
+### 6º Passo - Crie a primeira opção do menu (listar todos os livros)
