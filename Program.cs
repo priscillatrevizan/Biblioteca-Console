@@ -50,3 +50,46 @@ pessoa3.DevolverLivros(livro3);
 
 Console.WriteLine("---------------------------------------------------------------------");
 
+Console.WriteLine("\n>>> Testando a Classe Biblioteca, recebendo Livros e Pessoas <<<");
+Biblioteca biblioteca = new Biblioteca();
+
+var livrosNovos = new List<Livro> {
+    new(1, "As Crônicas de Nárnia"),
+    new(2, "O Senhor dos Anéis"),
+    new(3, "Harry Potter")
+};
+var usuarios = new List<Pessoa> { pessoa1, pessoa2, pessoa3 };
+
+livrosNovos.ForEach(biblioteca.CadastrarLivro);
+usuarios.ForEach(biblioteca.CadastrarUsuario);
+
+Console.WriteLine("\n>>> Listando Livros na Biblioteca <<<");
+biblioteca.ListarLivros();
+
+Console.WriteLine("\n>>> Emprestando Livros para Pessoas <<<");
+for (int i = 0; i < usuarios.Count; i++)
+{
+    Console.WriteLine("\nEmprestimo ---");
+    biblioteca.EmprestarLivro(livrosNovos[i], usuarios[i]);
+    Console.WriteLine(">>> Atualizando a lista de Livros na Biblioteca <<<");
+    biblioteca.ListarLivros();
+    ExibirStatusUsuario(usuarios[i]);
+}
+
+Console.WriteLine("\n>>> Devolvendo Livros para Pessoas <<<");
+for (int i = 0; i < usuarios.Count; i++)
+{
+    biblioteca.DevolverLivro(livrosNovos[i], usuarios[i]);
+}
+
+Console.WriteLine("\n>>> Atualizando a lista de Livros na Biblioteca após Devoluções <<<");
+biblioteca.ListarLivros();
+usuarios.Take(2).ToList().ForEach(ExibirStatusUsuario);
+
+// --- Função Auxiliar para Simplificação ---
+void ExibirStatusUsuario(Pessoa p)
+{
+    Console.WriteLine($"\n>>> O usuário ({p.Nome}) agora tem os seguintes livros emprestados: <<<");
+    if (!p.Livros.Any()) Console.WriteLine("Nenhum livro.");
+    else p.Livros.ForEach(l => Console.WriteLine($"- {l.Titulo}"));
+}

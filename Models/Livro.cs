@@ -43,8 +43,8 @@ public class Livro
     if (Status == StatusEmprestado)
     {
       Status = StatusDisponivel;
+      Console.WriteLine($" Livro {Titulo} devolvido com sucesso por {Locatario}.");
       Locatario = string.Empty; // limpa o locatário
-      Console.WriteLine(" Livro devolvido com sucesso.");
       return true;
     }
     else

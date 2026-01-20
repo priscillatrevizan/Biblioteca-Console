@@ -41,3 +41,17 @@ Projeto em Aula
 >> Devolver(Livro livro)
 
 -----
+
+### 4º Passo - Criar a Classe Biblioteca
+
+- Livros list
+- Pessoas list
+
+#### O que a biblioteca pode fazer com o livro?
+
+>> Construtor() 
+>> CadastrarLivro(Livro livro)  - Adicionar um livro na minha lista de livros
+>> CadastrarUsuario(Pessoa pessoa) - Adicionar um usuário na minha lista de livros
+>> ListarLivros() // percorrer os itens da lista e exibir o id, nome e status de cada livro
+>> EmprestarLivro(Livro livro, pessoa pessoa) //mudar o status do livro para emprestado //adici onaro livro na lista do usuário > pessoa.PegarLivro(livro)
+>> DevolverLivro)
