@@ -55,3 +55,9 @@ Projeto em Aula
 >> ListarLivros() // percorrer os itens da lista e exibir o id, nome e status de cada livro
 >> EmprestarLivro(Livro livro, pessoa pessoa) //mudar o status do livro para emprestado //adici onaro livro na lista do usuário > pessoa.PegarLivro(livro)
 >> DevolverLivro)
+
+-----
+
+###  5º Passo - Adicione livros na lista da biblioteca
+
+- Usar o método CadastrarLivro.

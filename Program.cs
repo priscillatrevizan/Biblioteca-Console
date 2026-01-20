@@ -1,8 +1,8 @@
-﻿//Testes de Classes
-
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+
+//Testes de Classes
 
 Console.WriteLine("=== Testes de Classes ===");
 Console.WriteLine(">>> Testando a Classe livro, recebendo ID, Título e Status <<<");
@@ -93,3 +93,11 @@ void ExibirStatusUsuario(Pessoa p)
     if (!p.Livros.Any()) Console.WriteLine("Nenhum livro.");
     else p.Livros.ForEach(l => Console.WriteLine($"- {l.Titulo}"));
 }
+
+//Testes de métodos
+
+Console.WriteLine("\n>>>Usando o Método Cadastrar Livro na Biblioteca<<<");
+var livroExtra = new Livro(4, "O Hobbit - **LIVRO NOVO**");
+biblioteca.CadastrarLivro(livroExtra);
+biblioteca.ListarLivros();
+

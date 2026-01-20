@@ -31,7 +31,7 @@ public class Biblioteca
     {
         foreach (var l in Livros)
         {
-            Console.WriteLine($"ID: {l.ID} - Título:{l.Titulo} - Status: {l.Status}");
+            Console.WriteLine($"ID: {l.ID} - Título: {l.Titulo} - Status: {l.Status}");
         }
     }
 
